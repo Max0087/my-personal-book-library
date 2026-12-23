@@ -53,6 +53,64 @@ footer{text-align:center;color:#81758e;font-size:12px;padding:27px 0 12px}
 .category-card.magazine{border-color:#52617c;background:linear-gradient(135deg,#283449,#171b25)}.category-card.magazine .category-icon{background:#93c5fd33}
 .category-card.selected{outline:2px solid #c4a4ff;box-shadow:0 0 0 4px #a78bfa20}
 @media(min-width:650px){.category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Ultra Premium visual refresh — preserves existing app behavior */
+:root{
+ --bg:#07050d;--surface:#100d19;--surface2:#181226;--surface3:#241936;
+ --line:#493365;--purple:#c4a5ff;--violet:#985cff;--pink:#e7c7ff;
+ --muted:#b2a5c5;--white:#fffaff;--glow:#a855f733;
+}
+html{scroll-behavior:smooth}
+body{
+ background:
+ radial-gradient(ellipse at 78% -8%,#7c3aed38 0,transparent 33%),
+ radial-gradient(ellipse at 0% 42%,#4c1d9530 0,transparent 36%),
+ radial-gradient(ellipse at 90% 90%,#6d28d91c 0,transparent 30%),#07050d;
+ letter-spacing:.01em;
+}
+header{padding-top:26px;padding-bottom:18px}
+.logo{width:52px;height:52px;border-radius:18px;background:linear-gradient(145deg,#d8b4fe 0%,#9333ea 42%,#4c1d95 100%);box-shadow:0 10px 34px #9333ea55,inset 0 1px 1px #ffffff80}
+h1{letter-spacing:-.8px}
+.hero{
+ background:linear-gradient(120deg,#28153f 0%,#1b1230 48%,#110d1e 100%);
+ border:1px solid #68468b;border-radius:30px;padding:30px;
+ box-shadow:0 22px 65px #0008,0 0 42px #8b5cf61a,inset 0 1px #ffffff1c;
+}
+.hero:before{content:"";position:absolute;width:270px;height:270px;right:6%;bottom:-210px;border-radius:50%;border:1px solid #c084fc2b;box-shadow:0 0 0 24px #c084fc08,0 0 0 48px #c084fc06;pointer-events:none}
+.hero:after{width:250px;height:250px;right:-100px;top:-130px;background:#c084fc2c;filter:blur(12px)}
+.hero h2{font-size:clamp(26px,5vw,35px);letter-spacing:-1.25px}
+.hero p{color:#d5c8e8}
+.stat{background:linear-gradient(145deg,#ffffff12,#ffffff05);border:1px solid #ffffff20;border-radius:18px;box-shadow:inset 0 1px #ffffff0d}
+.stat b{color:#fff;font-size:25px}
+.section-head{margin-top:27px;margin-bottom:12px}
+.section-head h2{font-size:18px;letter-spacing:-.45px}
+.search{background:linear-gradient(145deg,#171126,#100c19);border:1px solid #51406b;border-radius:16px;box-shadow:0 8px 24px #0003,inset 0 1px #ffffff0a}
+.search:focus{border-color:#c084fc;box-shadow:0 0 0 4px #a855f72a,0 8px 24px #0003}
+button,.upload{background:linear-gradient(135deg,#c084fc 0%,#9333ea 48%,#6d28d9 100%);border:1px solid #d8b4fe66;border-radius:15px;box-shadow:0 8px 23px #7e22ce3b,inset 0 1px #ffffff3b;font-weight:700}
+button:hover{filter:brightness(1.13);transform:translateY(-1px)}
+.secondary{background:linear-gradient(145deg,#251a38,#171122);border:1px solid #60477a;color:#f0e5ff;box-shadow:inset 0 1px #ffffff12}
+.danger{background:linear-gradient(145deg,#482036,#281322);border-color:#87405d}
+.chip{background:linear-gradient(145deg,#171222,#100d18);border-color:#49365f}
+.chip.active{background:linear-gradient(135deg,#a855f7,#6d28d9);border-color:#d8b4fe;box-shadow:0 7px 22px #9333ea55,inset 0 1px #ffffff40}
+.grid{gap:16px}
+.book{background:linear-gradient(155deg,#21172f 0%,#130e1e 70%);border:1px solid #4b365f;border-radius:21px;padding:13px;box-shadow:0 13px 30px #0004,inset 0 1px #ffffff0d;transition:transform .2s,border-color .2s,box-shadow .2s}
+.book:hover{transform:translateY(-3px);border-color:#9b6bd0;box-shadow:0 17px 35px #0006,0 0 22px #9333ea18}
+.cover{height:164px;border-radius:15px;background:radial-gradient(circle at 30% 20%,#a855f766,transparent 48%),linear-gradient(145deg,#48256d,#24183e 65%,#130e1e);box-shadow:inset 0 1px #ffffff35,0 8px 18px #0003}
+.book h3{font-size:14px;letter-spacing:-.15px}
+.book-actions button{border-radius:11px}
+.category-section{margin-top:28px}
+.category-grid{gap:13px}
+.category-card{border-radius:19px;padding:15px 13px;background:linear-gradient(135deg,#291a3d,#151020);border-color:#594071;box-shadow:0 9px 23px #0003,inset 0 1px #ffffff13;transition:transform .18s,border-color .18s,box-shadow .18s}
+.category-card:hover{transform:translateY(-2px);border-color:#a77bd5;box-shadow:0 13px 28px #0005,0 0 18px #9333ea20}
+.category-card .category-icon{width:46px;height:46px;border:1px solid #ffffff17;box-shadow:inset 0 1px #ffffff1b}
+.empty{background:linear-gradient(145deg,#1b1328,#0e0a16);border:1px dashed #765493;border-radius:24px}
+.sheet{background:linear-gradient(145deg,#251834,#120e1d);border-color:#684887;box-shadow:0 28px 90px #000b,inset 0 1px #ffffff14}
+.field input,.field select{background:#0d0915;border-color:#59416e}
+.readerbar{background:linear-gradient(90deg,#21152f,#110d1b);border-color:#4a345e}
+footer{color:#9585aa}
+@media(min-width:700px){.hero{padding:35px}.grid{gap:18px}}
+@media(max-width:420px){.hero{padding:23px}.cover{height:148px}}
+
 </style></head>
 <body>
 <header><div class="brand"><div class="logo">▤</div><div><h1>My Personal Book Library</h1><small>Your books. Your device. Your space.</small></div></div><button class="secondary" id="installBtn" hidden>Install</button></header>
